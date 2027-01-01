@@ -1,0 +1,328 @@
+{
+  "schema_version": 1,
+  "updated_utc": "2027-01-01T23:05:58Z",
+  "launcher": {
+    "latest_version": "1.3.0",
+    "release_url": "https://github.com/cipriansimion2584-cmyk/cipriansimi-hub/releases/latest",
+    "download_url": "https://github.com/cipriansimion2584-cmyk/cipriansimi-hub/releases/latest/download/CiprianSimi-Hub.exe",
+    "sha256": "2203c1bf731154062ee3204984d844dc0ce096cfb75b9a062078784fac39d4f0",
+    "changelog": [
+      "Lansare oficiala I Am Jesus Christ RO v1.0 (3.623 intrari traduse complet, instalare curata fara modificarea jocului)",
+      "Actualizare automata cu 1 click si suport complet GTA VI, RDR2, KCD2, 007 First Light si I Am Jesus Christ",
+      "Include Crimson Desert si Black Myth: Wukong in catalog (Tradus 100% · Acces restrictionat momentan)",
+      "Radio RO Live actualizat cu 8 posturi romanesti (inclusiv ProFM)"
+    ],
+    "sig": "0JzRZLn+tXUY/Hl6mTQv0SxGcQo0Uv9VUxvRgJjnsHdHbBlozG9hNEzy87K4kLWLA2kkwTZ4lrkAuBRitwJGAQ=="
+  },
+  "support": {
+    "revolut": "https://revolut.me/claudi7am7",
+    "paypal": "https://paypal.me/5imy",
+    "tiktok": "https://www.tiktok.com/@cipriansimi",
+    "github": "https://github.com/cipriansimion2584-cmyk"
+  },
+  "anti_scam_notice": "Sursa oficiala @cipriansimi — pachete verificate automat inainte de instalare.",
+  "radio_stations": [
+    {
+      "id": "kiss-fm",
+      "name": "Kiss FM",
+      "genre": "Pop / Hits",
+      "stream_url": "https://live.kissfm.ro/kissfm.aacp"
+    },
+    {
+      "id": "profm",
+      "name": "ProFM",
+      "genre": "Pop / Hits",
+      "stream_url": "https://edge126.rcs-rds.ro/profm/profm.mp3"
+    },
+    {
+      "id": "digi-fm",
+      "name": "Digi FM",
+      "genre": "Stiri / Hits",
+      "stream_url": "https://edge76.rcs-rds.ro/digifm/digifm.mp3"
+    },
+    {
+      "id": "radio-trapanele",
+      "name": "Radio Trapanele",
+      "genre": "Trapanele / Manele",
+      "stream_url": "https://live.radiotrapanele.ro/8132/stream"
+    },
+    {
+      "id": "radio-hot",
+      "name": "Radio Hot Style",
+      "genre": "Manele / Party",
+      "stream_url": "https://live.radiohot.ro/8000/stream"
+    },
+    {
+      "id": "radio-flo-manele",
+      "name": "Radio Flo Manele",
+      "genre": "Manele HD",
+      "stream_url": "https://live.radioflomanele.ro:8084/stream"
+    },
+    {
+      "id": "k-session",
+      "name": "K Session",
+      "genre": "Club / Mix",
+      "stream_url": "https://stream.zeno.fm/hhefxvz5qxhvv"
+    },
+    {
+      "id": "rgv-live",
+      "name": "RGV Live",
+      "genre": "Live / Mix",
+      "stream_url": "https://radio.sonicpanel.ro/8130/stream"
+    }
+  ],
+  "games": [
+    {
+      "id": "gta6-ro",
+      "title": "Grand Theft Auto VI",
+      "subtitle": "Traducere completa in limba romana pentru toate porturile PC",
+      "status": "available",
+      "adapter": "gta6_multi_port",
+      "access": {
+        "type": "free"
+      },
+      "latest_version": "v1.43",
+      "lines_translated": 572131,
+      "size_mb": 11.6,
+      "release_date": "2026-12-30",
+      "repo": "cipriansimion2584-cmyk/gta6-ro",
+      "download_url": "https://github.com/cipriansimion2584-cmyk/cipriansimi-hub/releases/download/pkg-store/gta6-ro-v1.43.cspkg",
+      "package_sha256": "8c1440b396feddf5b7bc38fa5ef2931eb80608559b9337a90869b77f39ea9fda",
+      "featured": true,
+      "badge_text": "Cel mai popular",
+      "steam_app_ids": [],
+      "highlights": [
+        "572.131 linii traduse complet (100% offline, fara diacritice)",
+        "Suporta 21 porturi PC (PortWatch VI 2026): VODKA Continued, VIctory-Bogdy (AMD & NVIDIA), Suspect v3, Darner, Coroq, larp-more-better, Yotikz, WingVIn, Polka, Legion, Cola, Mandy, VCRR, Clancy, AURA, Tequila, LarpCity, MiniXS, Leila",
+        "Instalare modulara pe 7 categorii + modul optional Radio RO Live in joc (Num 5/4/6/+/-) + diagnoza si dezinstalare curata"
+      ],
+      "categories": [
+        {
+          "id": "06_story_subtitles.tsv",
+          "label": "Subtitrari poveste & cutscene-uri (249.710)",
+          "default_enabled": true
+        },
+        {
+          "id": "04_missions_gameplay.tsv",
+          "label": "Obiective & indicatii misiuni (8.134)",
+          "default_enabled": true
+        },
+        {
+          "id": "01_ui_prompts.tsv",
+          "label": "Meniuri, setari, HUD & butoane (23.952)",
+          "default_enabled": true
+        },
+        {
+          "id": "02_gameplay_messages.tsv",
+          "label": "Mesaje SMS & tutoriale (10.709)",
+          "default_enabled": true
+        },
+        {
+          "id": "07_ped_dialogue.tsv",
+          "label": "Replici pietoni / strada (243.884)",
+          "default_enabled": true
+        },
+        {
+          "id": "05_world_items_social.tsv",
+          "label": "Social media & obiecte (34.374)",
+          "default_enabled": true
+        },
+        {
+          "id": "03_world_articles.tsv",
+          "label": "Articole stiri & documente (1.368)",
+          "default_enabled": true
+        },
+        {
+          "id": "radio_ro_live",
+          "label": "Optional: Radio RO Live in joc (8 posturi romanesti — Num 5 Play/Stop, Num 4/6 Post, Num +/- Volum)",
+          "default_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "rdr2-ro",
+      "title": "Red Dead Redemption 2",
+      "subtitle": "Traducere completa in limba romana (4 module independente)",
+      "status": "available",
+      "adapter": "rdr2_lml_modular",
+      "access": {
+        "type": "free"
+      },
+      "latest_version": "v1.3",
+      "lines_translated": 244384,
+      "size_mb": 7.5,
+      "release_date": "2026-12-29",
+      "repo": "cipriansimion2584-cmyk/rdr2-ro",
+      "download_url": "https://github.com/cipriansimion2584-cmyk/cipriansimi-hub/releases/download/pkg-store/rdr2-ro-v1.3.cspkg",
+      "package_sha256": "235a6a9ae6645351a8aa98eb6452a41eeb149fe0c23bf10abb735f3a80d61048",
+      "featured": false,
+      "badge_text": "Actualizat",
+      "steam_app_ids": [
+        1174180
+      ],
+      "highlights": [
+        "244.384 linii traduse integral (meniuri, tutoriale, misiuni, poveste)",
+        "Compatibil Steam, Epic Games si Rockstar Games Launcher",
+        "Pastreaza intacte celelalte moduri din folderul lml si salvarile"
+      ],
+      "categories": [
+        {
+          "id": "01_ui_menus.gxt2",
+          "label": "Meniuri, Setari, HUD & Etichete (41.716)",
+          "default_enabled": true
+        },
+        {
+          "id": "02_tutorials_compendium.gxt2",
+          "label": "Tutoriale, Compendiu & Jurnal (6.003)",
+          "default_enabled": true
+        },
+        {
+          "id": "03_missions_world.gxt2",
+          "label": "Obiective Misiuni, Locatii & NPC (21.206)",
+          "default_enabled": true
+        },
+        {
+          "id": "04_story_subtitles.gxt2",
+          "label": "Subtitrari Poveste & Dialoguri (175.460)",
+          "default_enabled": true
+        }
+      ]
+    },
+    {
+      "id": "kcd2-ro",
+      "title": "Kingdom Come: Deliverance II",
+      "subtitle": "Traducere completa in limba romana (mod nativ curat)",
+      "status": "available",
+      "adapter": "kcd2_additive_mod",
+      "access": {
+        "type": "free"
+      },
+      "latest_version": "v1.2",
+      "lines_translated": 204083,
+      "size_mb": 11.3,
+      "release_date": "2026-12-29",
+      "repo": "cipriansimion2584-cmyk/kcd2-ro",
+      "download_url": "https://github.com/cipriansimion2584-cmyk/cipriansimi-hub/releases/download/pkg-store/kcd2-ro-v1.2.cspkg",
+      "package_sha256": "f4b614d178505812f405e61bc2e77f7fe784dba020e9069224f0be3d56ded582",
+      "featured": false,
+      "badge_text": "Mod nativ",
+      "steam_app_ids": [
+        1771300
+      ],
+      "highlights": [
+        "204.083 intrari traduse (interfata, codex, jurnal, misiuni si subtitrari)",
+        "Nu modifica niciun fisier original al jocului (instalare pura in mods\\kcd2_romana)",
+        "Detecteaza automat eventuale conflicte cu alte moduri de localizare"
+      ],
+      "categories": []
+    },
+    {
+      "id": "crimson-desert-ro",
+      "title": "Crimson Desert",
+      "subtitle": "Traducere 100% finalizata in limba romana — acces restrictionat momentan",
+      "status": "restricted",
+      "adapter": "managed_backup_patch",
+      "access": {
+        "type": "free"
+      },
+      "latest_version": "Tradus 100%",
+      "lines_translated": 174804,
+      "size_mb": 0.0,
+      "release_date": "Acces restrictionat",
+      "repo": "cipriansimion2584-cmyk",
+      "download_url": "",
+      "package_sha256": "",
+      "featured": false,
+      "badge_text": "Tradus 100% · Acces restrictionat",
+      "steam_app_ids": [],
+      "highlights": [
+        "174.804 linii traduse 100% in limba romana (fara diacritice, verificat complet)",
+        "Descarcarea si instalarea sunt restrictionate momentan — fara link public activ",
+        "La ridicarea restrictiei, instalarea se va debloca automat in CiprianSimi Hub"
+      ],
+      "categories": []
+    },
+    {
+      "id": "007-first-light-ro",
+      "title": "007 First Light",
+      "subtitle": "Traducere completa in limba romana (meniuri, misiuni si subtitrari)",
+      "status": "available",
+      "adapter": "managed_backup_patch",
+      "access": {
+        "type": "free"
+      },
+      "latest_version": "v1.0",
+      "lines_translated": 36776,
+      "size_mb": 46.0,
+      "release_date": "2027-01-01",
+      "repo": "cipriansimion2584-cmyk/007-first-light-ro",
+      "download_url": "https://github.com/cipriansimion2584-cmyk/cipriansimi-hub/releases/download/pkg-store/007-first-light-ro-v1.0.cspkg",
+      "package_sha256": "bea7cdadbfaca38fcd938d51b51c7674c60d47e7ded716f64ce52774fa896734",
+      "featured": false,
+      "badge_text": "Nou",
+      "steam_app_ids": [],
+      "highlights": [
+        "36.776 intrari traduse complet in romana (8.890 meniuri & obiective + 27.886 replici si subtitrari sincronizate, fara diacritice)",
+        "Instalare curata cu backup automat — salvarile si progresul jocului raman 100% intacte",
+        "Diagnoza completa si dezinstalare curata cu restaurarea automata a configuratiei originale"
+      ],
+      "categories": []
+    },
+    {
+      "id": "i-am-jesus-christ-ro",
+      "title": "I Am Jesus Christ",
+      "subtitle": "Traducere completa in limba romana (dialoguri, poveste, codex si meniuri)",
+      "status": "available",
+      "adapter": "managed_backup_patch",
+      "access": {
+        "type": "free"
+      },
+      "latest_version": "v1.0",
+      "lines_translated": 3623,
+      "size_mb": 0.2,
+      "release_date": "2027-01-02",
+      "repo": "cipriansimion2584-cmyk/i-am-jesus-christ-ro",
+      "download_url": "https://github.com/cipriansimion2584-cmyk/cipriansimi-hub/releases/download/pkg-store/i-am-jesus-christ-ro-v1.0.cspkg",
+      "package_sha256": "376281501e22894a7b9206a47fbcf490cdf251e851c1a0e379979cd5a11a2b67",
+      "featured": false,
+      "badge_text": "Nou",
+      "steam_app_ids": [
+        1198970
+      ],
+      "highlights": [
+        "3.623 intrari traduse 100% in romana (3.442 siruri unice: dialoguri, subtitrari biblice, misiuni, codex si meniuri, fara diacritice)",
+        "Instalare 100% neinvaziva — nu modifica niciun fisier original al jocului si pastreaza salvarile intacte",
+        "Diagnoza integritate SHA-256 si dezinstalare curata cu 1 click"
+      ],
+      "categories": []
+    },
+    {
+      "id": "black-myth-wukong-ro",
+      "title": "Black Myth: Wukong",
+      "subtitle": "Traducere 100% finalizata in limba romana — acces restrictionat momentan",
+      "status": "restricted",
+      "adapter": "managed_backup_patch",
+      "access": {
+        "type": "free"
+      },
+      "latest_version": "Tradus 100%",
+      "lines_translated": 39396,
+      "size_mb": 0.0,
+      "release_date": "Acces restrictionat",
+      "repo": "cipriansimion2584-cmyk",
+      "download_url": "",
+      "package_sha256": "",
+      "featured": false,
+      "badge_text": "Tradus 100% · Acces restrictionat",
+      "steam_app_ids": [
+        2358720
+      ],
+      "highlights": [
+        "39.396 intrari traduse 100% in limba romana (meniuri, jurnal, talente si dialoguri — fara diacritice, verificat complet)",
+        "Descarcarea si instalarea sunt restrictionate momentan — fara link public activ",
+        "La ridicarea restrictiei, instalarea se va debloca automat in CiprianSimi Hub"
+      ],
+      "categories": []
+    }
+  ]
+}
